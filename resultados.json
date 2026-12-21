@@ -1,0 +1,109 @@
+{
+  "linea_base_siempre_pasa": {
+    "accuracy": 0.9331,
+    "precision_falla": 0.0,
+    "recall_falla": 0.0,
+    "f1_falla": 0.0,
+    "roc_auc": 0.5,
+    "matriz_confusion": [
+      [
+        293,
+        0
+      ],
+      [
+        21,
+        0
+      ]
+    ]
+  },
+  "regresion_logistica": {
+    "accuracy": 0.8376,
+    "precision_falla": 0.1053,
+    "recall_falla": 0.1905,
+    "f1_falla": 0.1356,
+    "roc_auc": 0.6208,
+    "matriz_confusion": [
+      [
+        259,
+        34
+      ],
+      [
+        17,
+        4
+      ]
+    ]
+  },
+  "random_forest": {
+    "accuracy": 0.9331,
+    "precision_falla": 0.0,
+    "recall_falla": 0.0,
+    "f1_falla": 0.0,
+    "roc_auc": 0.7817,
+    "matriz_confusion": [
+      [
+        293,
+        0
+      ],
+      [
+        21,
+        0
+      ]
+    ]
+  },
+  "regresion_logistica_umbral_ajustado": {
+    "umbral": 0.15,
+    "accuracy": 0.7707,
+    "precision_falla": 0.0678,
+    "recall_falla": 0.1905,
+    "f1_falla": 0.1,
+    "roc_auc": 0.6208,
+    "matriz_confusion": [
+      [
+        238,
+        55
+      ],
+      [
+        17,
+        4
+      ]
+    ]
+  },
+  "random_forest_umbral_ajustado": {
+    "umbral": 0.25,
+    "accuracy": 0.9045,
+    "precision_falla": 0.2632,
+    "recall_falla": 0.2381,
+    "f1_falla": 0.25,
+    "roc_auc": 0.7817,
+    "matriz_confusion": [
+      [
+        279,
+        14
+      ],
+      [
+        16,
+        5
+      ]
+    ]
+  },
+  "resumen_datos": {
+    "piezas": 1567,
+    "sensores_originales": 590,
+    "pasan": 1463,
+    "fallan": 104,
+    "proporcion_falla": 0.0664,
+    "fecha_min": "2008-07-19 11:55:00",
+    "fecha_max": "2008-10-17 06:07:00",
+    "celdas_faltantes": 41951,
+    "columnas_con_faltantes": 538,
+    "columnas_eliminadas_mas_50pct": 28,
+    "sensores_finales": 562,
+    "top_sensor_importancia": {
+      "103": 0.0145,
+      "59": 0.0127,
+      "33": 0.0123,
+      "130": 0.0111,
+      "477": 0.0103
+    }
+  }
+}
