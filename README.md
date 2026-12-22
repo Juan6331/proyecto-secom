@@ -98,6 +98,8 @@ de los datos.*
 
 ## Cómo reproducirlo
 
+El archivo `data/secom.data` (5.4 MB) no está en el repositorio: se descarga del [dataset SECOM de UCI](https://archive.ics.uci.edu/dataset/179/secom) y se coloca en `data/`.
+
 ```bash
 python3 -m venv venv
 source venv/bin/activate
